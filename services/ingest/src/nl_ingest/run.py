@@ -11,6 +11,6 @@ def main() -> None:
     today = date.today()
     print(build_run_id(today))
 
+
 if __name__ == "__main__":
     main()
-    
